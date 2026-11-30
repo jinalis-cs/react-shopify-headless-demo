@@ -1,0 +1,91 @@
+.react-demo-page {
+  --demo-ink: #25241f;
+  --demo-muted: #77746c;
+  --demo-line: #dedbd2;
+  --demo-paper: #f5f3ed;
+  min-height: 100vh;
+  padding: 0 clamp(1.25rem, 7vw, 7rem);
+  background: var(--demo-paper);
+  color: var(--demo-ink);
+  font-family: 'Helvetica Neue', Arial, sans-serif;
+  text-align: left;
+  box-sizing: border-box;
+}
+.react-demo-page *, .react-demo-page *::before, .react-demo-page *::after { box-sizing: border-box; }
+.practice-header { min-height: 76px; display: flex; justify-content: space-between; align-items: center; gap: 2rem; border-bottom: 1px solid var(--demo-line); }
+.practice-brand { color: var(--demo-ink); font-size: 1.05rem; font-weight: 700; letter-spacing: -.04em; text-decoration: none; }
+.practice-brand span { font-weight: 400; }
+.practice-header nav { display: flex; align-items: center; gap: 2rem; }
+.practice-header nav a { color: var(--demo-muted); font-size: .75rem; text-decoration: none; }
+.practice-header nav a:hover, .practice-header nav a.active { color: var(--demo-ink); }
+.practice-intro { max-width: 800px; padding: clamp(3.5rem, 7vw, 6rem) 0 3rem; }
+.practice-kicker, .practice-number { margin: 0; color: var(--demo-muted); font-size: .61rem; font-weight: 600; letter-spacing: .14em; }
+.practice-intro h1 { margin: 1.1rem 0 .9rem; color: var(--demo-ink); font-size: clamp(3.2rem, 7vw, 5.5rem); font-weight: 400; line-height: .95; letter-spacing: -.07em; }
+.practice-intro h1 em { font-family: Georgia, serif; }
+.practice-intro > p:last-child { max-width: 490px; color: var(--demo-muted); font-size: .9rem; line-height: 1.7; }
+.practice-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; padding-bottom: 4rem; }
+.practice-panel { min-width: 0; padding: clamp(1.25rem, 3vw, 2rem); border: 1px solid var(--demo-line); background: rgba(255,255,255,.25); }
+.practice-panel h2, .practice-starter h2 { margin: .75rem 0 .45rem; color: var(--demo-ink); font-size: 1.2rem; font-weight: 500; letter-spacing: -.03em; }
+.practice-panel > p:not(.practice-number), .practice-starter > div > p:not(.practice-kicker) { color: var(--demo-muted); font-size: .77rem; line-height: 1.6; }
+.practice-counter { display: flex; justify-content: space-between; align-items: center; margin-top: 1.5rem; padding-top: 1rem; border-top: 1px solid var(--demo-line); }
+.practice-counter output { color: var(--demo-ink); font-size: 2rem; font-variant-numeric: tabular-nums; }
+.practice-counter > div { display: flex; gap: .5rem; }
+.practice-counter button { width: 38px; height: 38px; border: 1px solid var(--demo-line); background: transparent; color: var(--demo-ink); font: inherit; cursor: pointer; }
+.practice-counter button:hover { background: #e8e5dc; }
+.practice-label { display: block; margin: 1.1rem 0 .45rem; color: var(--demo-ink); font-size: .73rem; }
+.practice-input { width: 100%; min-width: 0; min-height: 43px; padding: .65rem .75rem; border: 1px solid #d7d4cb; border-radius: 0; background: rgba(255,255,255,.5); color: var(--demo-ink); font: inherit; font-size: .78rem; }
+.practice-input:focus { outline: 2px solid #8c8a65; outline-offset: 2px; }
+.practice-result { margin: .85rem 0 0; color: var(--demo-muted); font-size: .74rem; line-height: 1.6; }
+.practice-button { display: inline-flex; justify-content: center; align-items: center; min-height: 42px; padding: .65rem .9rem; border: 1px solid var(--demo-ink); background: var(--demo-ink); color: #fff; font: inherit; font-size: .73rem; cursor: pointer; text-decoration: none; }
+.practice-button:hover { background: transparent; color: var(--demo-ink); }
+.practice-panel > .practice-button { margin-top: 1rem; }
+.practice-add-form > div { display: flex; gap: .5rem; }
+.practice-add-form > div .practice-button { flex: none; }
+.practice-list { display: grid; gap: .4rem; margin: 1rem 0 0; padding: 0; list-style: none; }
+.practice-list li { display: flex; justify-content: space-between; gap: 1rem; padding: .55rem 0; border-bottom: 1px solid var(--demo-line); color: var(--demo-ink); font-size: .75rem; }
+.practice-list li span { color: var(--demo-muted); }
+.practice-user-form { display: grid; grid-template-columns: minmax(0, 1fr) minmax(80px, .55fr); gap: .7rem; align-items: end; }
+.practice-user-form .practice-label { margin-top: .5rem; }
+.practice-user-form > .practice-button { grid-column: 1 / -1; }
+.practice-panel-wide { grid-column: 1 / -1; }
+.practice-cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .7rem; margin-top: 1.2rem; }
+.practice-product-card { min-width: 0; padding: 1rem; border: 1px solid var(--demo-line); background: #f8f6f0; }
+.practice-product-card h3 { margin: 0 0 .5rem; color: var(--demo-ink); font-size: .85rem; font-weight: 500; }
+.practice-product-card > p, .practice-product-card > strong { color: var(--demo-muted); font-size: .7rem; }
+.practice-quantity { display: flex; align-items: center; gap: .45rem; margin: .8rem 0; color: var(--demo-muted); font-size: .68rem; }
+.practice-quantity span { margin-right: auto; }
+.practice-quantity output { min-width: 1rem; color: var(--demo-ink); text-align: center; }
+.practice-quantity button { width: 27px; height: 27px; border: 1px solid var(--demo-line); background: transparent; color: var(--demo-ink); cursor: pointer; }
+.practice-quantity button:disabled { opacity: .4; cursor: not-allowed; }
+.practice-product-card > strong { color: var(--demo-ink); font-weight: 500; }
+.practice-starter { display: grid; grid-template-columns: 100px minmax(0, 1fr) auto; gap: 1.5rem; align-items: center; margin: 0 0 4rem; padding: 1.5rem; border: 1px solid var(--demo-line); }
+.practice-starter h2 { margin: .5rem 0; }
+.practice-starter > div > p:not(.practice-kicker) { margin: 0; }
+.practice-logos { position: relative; width: 90px; height: 90px; }
+.practice-hero-image { width: 90px; height: 90px; }
+.practice-react-logo, .practice-vite-logo { position: absolute; left: 0; width: 45px; height: 45px; }
+.practice-react-logo { top: 15px; }
+.practice-vite-logo { right: 0; left: auto; bottom: 8px; width: 35px; height: 35px; }
+.practice-starter code { font-size: .7rem; }
+.practice-link-button { white-space: nowrap; }
+.practice-footer { display: flex; justify-content: space-between; gap: 1rem; padding: 1.3rem 0; border-top: 1px solid var(--demo-line); color: var(--demo-muted); font-size: .59rem; letter-spacing: .12em; }
+.practice-footer a { color: var(--demo-ink); text-decoration: none; }
+@media (max-width: 760px) {
+  .practice-header nav { gap: 1rem; }
+  .practice-starter { grid-template-columns: 80px minmax(0, 1fr); }
+  .practice-logos, .practice-hero-image { width: 72px; height: 72px; }
+  .practice-starter > .practice-link-button { grid-column: 1 / -1; justify-self: start; }
+}
+@media (max-width: 520px) {
+  .react-demo-page { padding-inline: 1rem; }
+  .practice-header { min-height: 68px; gap: .5rem; }
+  .practice-brand { font-size: .9rem; }
+  .practice-header nav { gap: .65rem; }
+  .practice-header nav a { font-size: .65rem; }
+  .practice-grid { grid-template-columns: 1fr; }
+  .practice-panel-wide { grid-column: auto; }
+  .practice-cards { grid-template-columns: 1fr; }
+  .practice-starter { grid-template-columns: 1fr; }
+  .practice-starter > .practice-link-button { grid-column: auto; }
+  .practice-footer { flex-direction: column; }
+}
